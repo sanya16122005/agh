@@ -1,0 +1,77 @@
+// ── ОСНОВНЫЕ ЦВЕТА ──────────────────────────
+$primary:        #f97316;
+$primary-dark:   #ea580c;
+$primary-light:  rgba(249,115,22, 0.15);
+$primary-mid:    #fb923c;
+
+// Фиолетовый
+$purple:         #6d28d9;
+$purple-dark:    #5b21b6;
+$purple-deep:    #4c1d95;
+
+// Платина / серебро
+$platinum:       #e8e8e8;
+$platinum-dark:  #b0b0b0;
+$platinum-light: #f4f4f4;
+
+// Антрацит
+$anthracite:     #1a1a2e;
+$anthracite-mid: #2a2a40;
+$anthracite-soft: #3a3a50;
+
+// Статусы
+$success:        #16a34a;
+$success-light:  rgba(22,163,74, 0.12);
+$danger:         #dc2626;
+$danger-light:   rgba(220,38,38, 0.10);
+$warning:        #d97706;
+$warning-light:  rgba(217,119,6, 0.10);
+
+// Фон — светлый v1-light
+$bg:             #f0f0f5;
+$bg-soft:        #e8e8ef;
+$sidebar-bg:     rgba(255,255,255, 0.55);
+$card-bg:        rgba(255,255,255, 0.50);
+$card-bg-solid:  #ffffff;
+$border:         rgba(0,0,0, 0.08);
+$border-dark:    rgba(0,0,0, 0.12);
+$border-outer:   rgba(0,0,0, 0.05);
+
+// ── Liquid glass tokens (light v1) ──────────
+$glass-blur:        blur(32px) saturate(1.5);
+$glass-blur-sm:     blur(22px) saturate(1.4);
+$glass-blur-lg:     blur(48px) saturate(1.7);
+$glass-bg:          rgba(255,255,255, 0.50);
+$glass-bg-medium:   rgba(255,255,255, 0.58);
+$glass-bg-heavy:    rgba(255,255,255, 0.65);
+$glass-bg-dark:     rgba(255,255,255, 0.72);
+$glass-bg-dark-heavy: rgba(255,255,255, 0.80);
+$glass-border:      1px solid rgba(0,0,0, 0.08);
+$glass-border-heavy: 1px solid rgba(0,0,0, 0.12);
+$glass-border-dark: 1px solid rgba(0,0,0, 0.06);
+$glass-border-outer: 1px solid rgba(0,0,0, 0.04);
+$glass-highlight:   inset 0 1px 0 0 rgba(255,255,255, 0.70);
+$glass-highlight-strong: inset 0 1.5px 0 0 rgba(255,255,255, 0.85);
+$glass-shadow:      0 2px 8px rgba(0,0,0, 0.06),
+                    0 8px 32px rgba(0,0,0, 0.08);
+$glass-shadow-lg:   0 4px 12px rgba(0,0,0, 0.08),
+                    0 16px 48px rgba(0,0,0, 0.12);
+
+// Типографика — тёмный текст на светлом фоне
+$text:           #1a1a2e;
+$text-muted:     rgba(26,26,46, 0.55);
+$text-light:     rgba(26,26,46, 0.35);
+
+// Размеры
+$radius-sm:      10px;
+$radius:         16px;
+$radius-lg:      22px;
+$radius-xl:      30px;
+$shadow-sm:      0 1px 3px rgba(0,0,0, 0.06);
+$shadow:         0 4px 18px rgba(0,0,0, 0.08);
+$shadow-lg:      0 12px 40px rgba(0,0,0, 0.12);
+$shadow-emerald: 0 4px 20px rgba(249,115,22, 0.4);
+
+// Layout
+$sidebar-width:  260px;
+$header-height:  64px;

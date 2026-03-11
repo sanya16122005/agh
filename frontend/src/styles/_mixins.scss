@@ -1,0 +1,117 @@
+@use 'variables' as v;
+
+// ── Liquid glass card (light v1) ──────────────
+@mixin card($padding: 24px) {
+  background: rgba(255,255,255, 0.50);
+  backdrop-filter: blur(32px) saturate(1.5);
+  -webkit-backdrop-filter: blur(32px) saturate(1.5);
+  border-radius: v.$radius;
+  border: 1px solid rgba(255,255,255, 0.70);
+  box-shadow:
+    0 2px 8px rgba(0,0,0, 0.06),
+    0 8px 32px rgba(0,0,0, 0.08),
+    inset 0 1px 0 rgba(255,255,255, 0.80);
+  padding: $padding;
+  position: relative;
+}
+
+// Heavy-frosted glass card
+@mixin card-heavy($padding: 24px) {
+  background: rgba(255,255,255, 0.60);
+  backdrop-filter: blur(36px) saturate(1.6);
+  -webkit-backdrop-filter: blur(36px) saturate(1.6);
+  border-radius: v.$radius;
+  border: 1px solid rgba(255,255,255, 0.75);
+  box-shadow:
+    0 4px 12px rgba(0,0,0, 0.08),
+    0 16px 48px rgba(0,0,0, 0.10),
+    inset 0 1px 0 rgba(255,255,255, 0.85);
+  padding: $padding;
+  position: relative;
+}
+
+// Solid glass card (for contrast sections)
+@mixin card-dark($padding: 24px) {
+  background: rgba(255,255,255, 0.70);
+  backdrop-filter: blur(28px) saturate(1.5);
+  -webkit-backdrop-filter: blur(28px) saturate(1.5);
+  border-radius: v.$radius;
+  border: 1px solid rgba(255,255,255, 0.80);
+  box-shadow:
+    0 2px 8px rgba(0,0,0, 0.06),
+    0 8px 32px rgba(0,0,0, 0.08),
+    inset 0 1px 0 rgba(255,255,255, 0.90);
+  padding: $padding;
+  position: relative;
+  color: v.$text;
+}
+
+@mixin flex($align: center, $justify: flex-start, $gap: 0px) {
+  display: flex;
+  align-items: $align;
+  justify-content: $justify;
+  gap: $gap;
+}
+
+@mixin btn($bg, $color: #fff) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background: $bg;
+  color: $color;
+  border: none;
+  border-radius: v.$radius-sm;
+  padding: 10px 22px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 0.2px;
+  font-family: inherit;
+  transition: filter 0.2s, transform 0.15s, box-shadow 0.2s;
+  white-space: nowrap;
+  &:hover    { filter: brightness(1.15); }
+  &:active   { transform: scale(0.97); }
+  &:disabled { opacity: 0.4; cursor: not-allowed; }
+}
+
+@mixin emerald-btn {
+  @include btn(v.$primary);
+  box-shadow: v.$shadow-emerald;
+  &:hover { filter: brightness(1.15); box-shadow: 0 4px 24px rgba(249,115,22, 0.55); }
+}
+
+@mixin input {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid rgba(0,0,0, 0.08);
+  border-radius: v.$radius-sm;
+  font-size: 14px;
+  color: v.$text;
+  background: rgba(255,255,255, 0.55);
+  backdrop-filter: blur(28px) saturate(1.5);
+  -webkit-backdrop-filter: blur(28px) saturate(1.5);
+  font-family: inherit;
+  transition: border-color 0.2s, box-shadow 0.3s, background 0.2s;
+  box-shadow: inset 0 1px 0 rgba(255,255,255, 0.60);
+
+  &:focus {
+    outline: none;
+    border-color: rgba(249,115,22, 0.5);
+    background: rgba(255,255,255, 0.70);
+    box-shadow: 0 0 0 3px rgba(249,115,22, 0.15), inset 0 1px 0 rgba(255,255,255, 0.70);
+  }
+  &::placeholder { color: v.$text-light; }
+}
+
+@mixin badge($bg, $color) {
+  display: inline-block;
+  background: $bg;
+  color: $color;
+  padding: 3px 10px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
